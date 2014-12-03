@@ -1,1 +1,1 @@
-Dla tych co nie znają githuba: try.github.io
+Dla tych co nie znają githuba: (http://try.github.io)
