@@ -1,1 +1,1 @@
-To jest test
+Użyteczna wiedza o projekcie.
