@@ -1,0 +1,1 @@
+Zadanie jest skończone, kiedy można zademonstrować jego funkcjonalność
