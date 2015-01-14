@@ -8,3 +8,4 @@
 8. wgrać chroma 
 9. zainstalować zen hub na chromie (dodatek)
 10. wybrać taska do realizacji
+11. stworzyć brancha z taskiem (numer_nazwa)
